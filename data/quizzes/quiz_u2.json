@@ -1,0 +1,131 @@
+{
+    "unidad": 2,
+    "titulo": "Software SPSS",
+    "descripcion": "Cuestionario sobre IBM SPSS Statistics: interfaz, comandos y procedimientos estadísticos.",
+    "tiempo_minutos": 15,
+    "intentos_max": 3,
+    "preguntas": [
+        {
+            "id": 1,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál es la extensión del archivo de datos nativo de SPSS?",
+            "opciones": [
+                ".csv",
+                ".sav",
+                ".xlsx",
+                ".dta"
+            ],
+            "respuesta": 1,
+            "explicacion": "SPSS guarda sus archivos de datos con extensión .sav. Los archivos de sintaxis usan .sps.",
+            "puntos": 10
+        },
+        {
+            "id": 2,
+            "tipo": "opcion_multiple",
+            "pregunta": "En el editor de datos de SPSS, la vista 'Variable View' sirve para:",
+            "opciones": [
+                "Ver los datos ingresados",
+                "Definir propiedades de las variables",
+                "Ejecutar análisis estadísticos",
+                "Importar archivos Excel"
+            ],
+            "respuesta": 1,
+            "explicacion": "La vista Variable View permite definir nombre, tipo, etiqueta, valores perdidos y nivel de medición de cada variable.",
+            "puntos": 10
+        },
+        {
+            "id": 3,
+            "tipo": "verdadero_falso",
+            "pregunta": "SPSS permite ejecutar análisis tanto mediante menús como mediante sintaxis de comandos.",
+            "respuesta": true,
+            "explicacion": "Una de las ventajas de SPSS es su doble interfaz: menús desplegables para usuarios sin programación, y sintaxis .sps para reproducibilidad y automatización.",
+            "puntos": 10
+        },
+        {
+            "id": 4,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué procedimiento de SPSS se usa para calcular estadísticas descriptivas básicas?",
+            "opciones": [
+                "REGRESSION",
+                "FREQUENCIES",
+                "CLUSTER",
+                "FACTOR"
+            ],
+            "respuesta": 1,
+            "explicacion": "FREQUENCIES (Analizar > Estadísticos descriptivos > Frecuencias) permite obtener distribuciones de frecuencia, medidas de tendencia central y dispersión.",
+            "puntos": 10
+        },
+        {
+            "id": 5,
+            "tipo": "opcion_multiple",
+            "pregunta": "En SPSS, el nivel de medición 'Escala' corresponde a variables:",
+            "opciones": [
+                "Nominales sin orden",
+                "Nominales con categorías",
+                "Ordinales o de intervalo/razón",
+                "Solo binarias"
+            ],
+            "respuesta": 2,
+            "explicacion": "SPSS usa 'Escala' para variables numéricas continuas (intervalo o razón), como edad, ingresos o puntajes de test.",
+            "puntos": 10
+        },
+        {
+            "id": 6,
+            "tipo": "verdadero_falso",
+            "pregunta": "En SPSS, el valor '99' puede etiquetarse como dato perdido (missing value).",
+            "respuesta": true,
+            "explicacion": "SPSS permite definir valores específicos como perdidos del usuario (user-missing values), como convenciones de codificación (-9, 99, 999, etc.).",
+            "puntos": 10
+        },
+        {
+            "id": 7,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué ventana de SPSS muestra los resultados de los análisis estadísticos?",
+            "opciones": [
+                "Data Editor",
+                "Syntax Editor",
+                "Output Viewer",
+                "Variable View"
+            ],
+            "respuesta": 2,
+            "explicacion": "El Output Viewer (visor de resultados) muestra tablas, gráficos y textos generados por los procedimientos estadísticos de SPSS.",
+            "puntos": 10
+        },
+        {
+            "id": 8,
+            "tipo": "opcion_multiple",
+            "pregunta": "Para realizar una prueba t de muestras independientes en SPSS se va a:",
+            "opciones": [
+                "Analizar > Correlaciones",
+                "Analizar > Comparar medias > Prueba T para muestras independientes",
+                "Analizar > Regresión > Lineal",
+                "Transformar > Calcular variable"
+            ],
+            "respuesta": 1,
+            "explicacion": "La prueba t de muestras independientes está en Analizar > Comparar medias > Prueba T para muestras independientes.",
+            "puntos": 10
+        },
+        {
+            "id": 9,
+            "tipo": "verdadero_falso",
+            "pregunta": "Los archivos de sintaxis SPSS (.sps) permiten reproducir exactamente el mismo análisis en otro momento o equipo.",
+            "respuesta": true,
+            "explicacion": "La sintaxis SPSS garantiza reproducibilidad: documentar y volver a ejecutar el mismo conjunto de operaciones en cualquier momento.",
+            "puntos": 10
+        },
+        {
+            "id": 10,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál función de SPSS crea nuevas variables basadas en condiciones lógicas?",
+            "opciones": [
+                "SORT CASES",
+                "COMPUTE",
+                "CROSSTABS",
+                "WEIGHT"
+            ],
+            "respuesta": 1,
+            "explicacion": "El comando COMPUTE (Transformar > Calcular variable) crea o modifica variables usando expresiones matemáticas o condicionales IF.",
+            "puntos": 10
+        }
+    ]
+}

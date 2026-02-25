@@ -1,0 +1,131 @@
+{
+    "unidad": 5,
+    "titulo": "Software Python",
+    "descripcion": "Cuestionario sobre Python para estadística: pandas, numpy, scipy, matplotlib y seaborn.",
+    "tiempo_minutos": 15,
+    "intentos_max": 3,
+    "preguntas": [
+        {
+            "id": 1,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué librería de Python es el estándar para manipulación de datos tabulares?",
+            "opciones": [
+                "NumPy",
+                "Pandas",
+                "Matplotlib",
+                "SciPy"
+            ],
+            "respuesta": 1,
+            "explicacion": "Pandas proporciona las estructuras DataFrame y Series para manipular datos tabulares de manera eficiente, similar a una hoja de cálculo en Python.",
+            "puntos": 10
+        },
+        {
+            "id": 2,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál función de Pandas lee un archivo CSV?",
+            "opciones": [
+                "pd.open_csv()",
+                "pd.read_csv()",
+                "pd.load_csv()",
+                "pd.import_csv()"
+            ],
+            "respuesta": 1,
+            "explicacion": "pd.read_csv('archivo.csv') es la función principal para cargar datos CSV en un DataFrame de Pandas.",
+            "puntos": 10
+        },
+        {
+            "id": 3,
+            "tipo": "verdadero_falso",
+            "pregunta": "NumPy proporciona arrays multidimensionales y operaciones matemáticas de alto rendimiento.",
+            "respuesta": true,
+            "explicacion": "NumPy (Numerical Python) es la base del ecosistema científico de Python: arrays N-dimensionales, operaciones vectorizadas y funciones matemáticas.",
+            "puntos": 10
+        },
+        {
+            "id": 4,
+            "tipo": "opcion_multiple",
+            "pregunta": "Para calcular estadísticas descriptivas de un DataFrame df en Pandas, se usa:",
+            "opciones": [
+                "df.statistics()",
+                "df.describe()",
+                "df.summary()",
+                "df.stats()"
+            ],
+            "respuesta": 1,
+            "explicacion": "df.describe() muestra count, mean, std, min, percentiles (25%, 50%, 75%) y max para todas las columnas numéricas.",
+            "puntos": 10
+        },
+        {
+            "id": 5,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué librería se usa para visualización estadística avanzada con estilos atractivos en Python?",
+            "opciones": [
+                "Plotly",
+                "Seaborn",
+                "PIL",
+                "OpenCV"
+            ],
+            "respuesta": 1,
+            "explicacion": "Seaborn está construido sobre Matplotlib y ofrece gráficos estadísticos con estilos atractivos por defecto: violín, caja, correlaciones, etc.",
+            "puntos": 10
+        },
+        {
+            "id": 6,
+            "tipo": "verdadero_falso",
+            "pregunta": "En Python, los Jupyter Notebooks permiten combinar código, resultados, visualizaciones y texto en un solo archivo .ipynb.",
+            "respuesta": true,
+            "explicacion": "Jupyter Notebooks son documentos interactivos que ejecutan código celda por celda, mostrando resultados inmediatamente junto al código y documentación.",
+            "puntos": 10
+        },
+        {
+            "id": 7,
+            "tipo": "opcion_multiple",
+            "pregunta": "Para filtrar filas de un DataFrame df donde 'edad' > 30, se escribe:",
+            "opciones": [
+                "df.filter(edad > 30)",
+                "df[df['edad'] > 30]",
+                "df.where(edad, 30)",
+                "df.select(edad > 30)"
+            ],
+            "respuesta": 1,
+            "explicacion": "El indexado booleano df[condición] es la forma estándar. También se puede usar df.query('edad > 30') como alternativa más legible.",
+            "puntos": 10
+        },
+        {
+            "id": 8,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué función de SciPy realiza una prueba de normalidad de Shapiro-Wilk?",
+            "opciones": [
+                "scipy.stats.normaltest()",
+                "scipy.stats.shapiro()",
+                "scipy.stats.kstest()",
+                "scipy.stats.normality()"
+            ],
+            "respuesta": 1,
+            "explicacion": "scipy.stats.shapiro(datos) retorna el estadístico W y el p-valor de la prueba de Shapiro-Wilk para normalidad.",
+            "puntos": 10
+        },
+        {
+            "id": 9,
+            "tipo": "verdadero_falso",
+            "pregunta": "Statsmodels es una librería de Python especializada en modelos estadísticos y econométricos.",
+            "respuesta": true,
+            "explicacion": "Statsmodels provee modelos lineales, GLM, series de tiempo, pruebas estadísticas y más, con output detallado similar a R o Stata.",
+            "puntos": 10
+        },
+        {
+            "id": 10,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál es el gestor de paquetes más común para instalar librerías de Python?",
+            "opciones": [
+                "npm",
+                "pip",
+                "brew",
+                "apt"
+            ],
+            "respuesta": 1,
+            "explicacion": "pip es el instalador de paquetes de Python por defecto. Ejemplo: pip install pandas numpy matplotlib seaborn. En entornos Anaconda también se usa conda.",
+            "puntos": 10
+        }
+    ]
+}

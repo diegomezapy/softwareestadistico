@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Office temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Local config
+.env.local
+
+# Archivos binarios pesados (PDFs, Word, Excel, imágenes)
+# Estos archivos son demasiado grandes para GitHub estándar
+# Los estudiantes acceden a ellos desde el servidor local / Drive
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+
+# Carpetas con materiales binarios
+planificacion/
+plantillas/
+imagenes/
+guia_didactica/
+
+# Pero SÍ incluir archivos web dentro de unidades (solo JSON, etc.)
+unidades/**/*.pdf
+unidades/**/*.docx
+

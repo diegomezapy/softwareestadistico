@@ -1,0 +1,131 @@
+{
+    "unidad": 4,
+    "titulo": "Software R",
+    "descripcion": "Cuestionario sobre R y RStudio: sintaxis, paquetes, visualización y análisis.",
+    "tiempo_minutos": 15,
+    "intentos_max": 3,
+    "preguntas": [
+        {
+            "id": 1,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál es el repositorio oficial de paquetes de R?",
+            "opciones": [
+                "PyPI",
+                "CRAN",
+                "NPM",
+                "GitHub"
+            ],
+            "respuesta": 1,
+            "explicacion": "CRAN (Comprehensive R Archive Network) es el repositorio oficial donde se publican y distribuyen los paquetes de R.",
+            "puntos": 10
+        },
+        {
+            "id": 2,
+            "tipo": "opcion_multiple",
+            "pregunta": "En R, ¿cuál operador se usa típicamente para asignar un valor a una variable?",
+            "opciones": [
+                "=",
+                "<-",
+                ":=",
+                "->"
+            ],
+            "respuesta": 1,
+            "explicacion": "En R se usa '<-' como operador de asignación por convención. También funciona '=' pero '<-' es el estilo idiomático de R.",
+            "puntos": 10
+        },
+        {
+            "id": 3,
+            "tipo": "verdadero_falso",
+            "pregunta": "El paquete 'ggplot2' en R se basa en la 'Gramática de los Gráficos' para crear visualizaciones.",
+            "respuesta": true,
+            "explicacion": "ggplot2, creado por Hadley Wickham, implementa la 'Grammar of Graphics', construyendo gráficos por capas (datos, estética, geometría, etc.).",
+            "puntos": 10
+        },
+        {
+            "id": 4,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué función de R calcula la media de un vector numérico?",
+            "opciones": [
+                "average(x)",
+                "mean(x)",
+                "sum(x)/n",
+                "median(x)"
+            ],
+            "respuesta": 1,
+            "explicacion": "La función mean(x) calcula el promedio aritmético de los valores en el vector x, ignorando NA si se especifica na.rm=TRUE.",
+            "puntos": 10
+        },
+        {
+            "id": 5,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué es un 'data frame' en R?",
+            "opciones": [
+                "Un tipo de gráfico",
+                "Una estructura tabular con columnas que pueden ser de diferentes tipos",
+                "Una función matemática",
+                "Un paquete de visualización"
+            ],
+            "respuesta": 1,
+            "explicacion": "Un data frame es la estructura de datos más usada en R para análisis: filas son observaciones y columnas son variables, pudiendo cada columna tener un tipo diferente.",
+            "puntos": 10
+        },
+        {
+            "id": 6,
+            "tipo": "verdadero_falso",
+            "pregunta": "El paquete 'dplyr' facilita la manipulación de datos usando verbos como filter(), select(), mutate() y summarise().",
+            "respuesta": true,
+            "explicacion": "dplyr (del tidyverse) ofrece una gramática de manipulación de datos con verbos intuitivos y el operador pipe '%>%' o '|>' para encadenar operaciones.",
+            "puntos": 10
+        },
+        {
+            "id": 7,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué función en R se usa para leer un archivo CSV?",
+            "opciones": [
+                "load.csv()",
+                "read.csv()",
+                "import.csv()",
+                "open.csv()"
+            ],
+            "respuesta": 1,
+            "explicacion": "read.csv() lee archivos CSV. También se puede usar read_csv() del paquete readr (más rápido) o fread() de data.table.",
+            "puntos": 10
+        },
+        {
+            "id": 8,
+            "tipo": "opcion_multiple",
+            "pregunta": "En RStudio, ¿qué panel muestra los gráficos generados?",
+            "opciones": [
+                "Console",
+                "Environment",
+                "Files",
+                "Plots"
+            ],
+            "respuesta": 3,
+            "explicacion": "El panel 'Plots' de RStudio muestra los gráficos generados, con opciones para navegar entre gráficos, exportar y ampliar.",
+            "puntos": 10
+        },
+        {
+            "id": 9,
+            "tipo": "verdadero_falso",
+            "pregunta": "Los R Markdown (.Rmd) permiten combinar código R, resultados y texto narrativo en un solo documento.",
+            "respuesta": true,
+            "explicacion": "R Markdown produce documentos dinámicos: el código se ejecuta al renderizar y los resultados se insertan en el documento HTML, PDF o Word.",
+            "puntos": 10
+        },
+        {
+            "id": 10,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál función de R realiza una prueba de hipótesis t de Student?",
+            "opciones": [
+                "ttest()",
+                "t.test()",
+                "student.test()",
+                "hypothesis.t()"
+            ],
+            "respuesta": 1,
+            "explicacion": "t.test() realiza pruebas t: una muestra, dos muestras independientes o pareadas. Ejemplo: t.test(grupo1, grupo2, var.equal=FALSE).",
+            "puntos": 10
+        }
+    ]
+}

@@ -1,0 +1,131 @@
+{
+    "unidad": 3,
+    "titulo": "Software Stata",
+    "descripcion": "Cuestionario sobre Stata: comandos, do-files, graficos y econometria.",
+    "tiempo_minutos": 15,
+    "intentos_max": 3,
+    "preguntas": [
+        {
+            "id": 1,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál es la extensión del archivo de script/programa de Stata?",
+            "opciones": [
+                ".sav",
+                ".do",
+                ".R",
+                ".sps"
+            ],
+            "respuesta": 1,
+            "explicacion": "Los scripts de Stata se llaman 'do-files' y tienen extensión .do. Los archivos de datos usan .dta.",
+            "puntos": 10
+        },
+        {
+            "id": 2,
+            "tipo": "opcion_multiple",
+            "pregunta": "En Stata, el comando para cargar datos desde un archivo .dta es:",
+            "opciones": [
+                "load data",
+                "use",
+                "read",
+                "import"
+            ],
+            "respuesta": 1,
+            "explicacion": "El comando 'use' carga datos en formato .dta nativo de Stata. Para otros formatos se usa 'import'.",
+            "puntos": 10
+        },
+        {
+            "id": 3,
+            "tipo": "verdadero_falso",
+            "pregunta": "En Stata, el comando 'summarize' proporciona estadísticas descriptivas de las variables.",
+            "respuesta": true,
+            "explicacion": "'summarize' (abreviado 'sum') muestra N, media, desviación estándar, mínimo y máximo. Con la opción 'detail' agrega percentiles y curtosis.",
+            "puntos": 10
+        },
+        {
+            "id": 4,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué hace el comando 'gen' en Stata?",
+            "opciones": [
+                "Genera un gráfico",
+                "Genera/crea una nueva variable",
+                "Genera un resumen estadístico",
+                "Genera un informe"
+            ],
+            "respuesta": 1,
+            "explicacion": "'generate' (abreviado 'gen') crea una nueva variable en el dataset. Por ejemplo: gen log_ingreso = log(ingreso).",
+            "puntos": 10
+        },
+        {
+            "id": 5,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué comando en Stata ejecuta una regresión lineal por mínimos cuadrados ordinarios?",
+            "opciones": [
+                "regress",
+                "ols",
+                "lm",
+                "reg linear"
+            ],
+            "respuesta": 0,
+            "explicacion": "El comando 'regress' (abreviado 'reg') ejecuta regresión OLS. Sintaxis: regress varDep var1 var2 ...",
+            "puntos": 10
+        },
+        {
+            "id": 6,
+            "tipo": "verdadero_falso",
+            "pregunta": "En Stata, el prefijo 'by:' permite ejecutar el mismo comando para cada grupo de una variable categórica.",
+            "respuesta": true,
+            "explicacion": "El prefijo 'bysort vargrupo:' ordena los datos y ejecuta el comando por cada categoría. Ejemplo: bysort sexo: summarize salario.",
+            "puntos": 10
+        },
+        {
+            "id": 7,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué representa el 'Results Window' (Ventana de Resultados) en Stata?",
+            "opciones": [
+                "El editor de do-files",
+                "La salida de los comandos ejecutados",
+                "El gestor de datos",
+                "El visor de gráficos"
+            ],
+            "respuesta": 1,
+            "explicacion": "La ventana de resultados muestra el output de todos los comandos ejecutados, incluyendo tablas de estadísticas y tests.",
+            "puntos": 10
+        },
+        {
+            "id": 8,
+            "tipo": "opcion_multiple",
+            "pregunta": "Para crear un histograma en Stata se usa:",
+            "opciones": [
+                "plot histogram",
+                "hist variable",
+                "graph bar",
+                "scatter x y"
+            ],
+            "respuesta": 1,
+            "explicacion": "El comando 'hist' o 'histogram' crea histogramas. Ejemplo: histogram ingreso, frequency.",
+            "puntos": 10
+        },
+        {
+            "id": 9,
+            "tipo": "verdadero_falso",
+            "pregunta": "Stata permite datos de panel (longitudinales) con el prefijo 'xtset'.",
+            "respuesta": true,
+            "explicacion": "'xtset panelvar timevar' declara la estructura de panel, habilitando comandos como xtreg para efectos fijos y aleatorios.",
+            "puntos": 10
+        },
+        {
+            "id": 10,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué comando de Stata muestra las primeras 10 observaciones del dataset?",
+            "opciones": [
+                "list top 10",
+                "head(10)",
+                "list in 1/10",
+                "print 10"
+            ],
+            "respuesta": 2,
+            "explicacion": "'list in 1/10' muestra las observaciones 1 a 10. También se puede usar 'browse' para abrir el editor de datos.",
+            "puntos": 10
+        }
+    ]
+}

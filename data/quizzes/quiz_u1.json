@@ -1,0 +1,131 @@
+{
+    "unidad": 1,
+    "titulo": "Aspectos Generales de los Softwares Estadísticos",
+    "descripcion": "Cuestionario de autoevaluación sobre conceptos fundamentales de software estadístico.",
+    "tiempo_minutos": 15,
+    "intentos_max": 3,
+    "preguntas": [
+        {
+            "id": 1,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál de los siguientes NO es un software estadístico?",
+            "opciones": [
+                "SPSS",
+                "Stata",
+                "R",
+                "Photoshop"
+            ],
+            "respuesta": 3,
+            "explicacion": "Photoshop es un software de edición de imágenes, no estadístico. SPSS, Stata y R son ampliamente usados en análisis estadístico.",
+            "puntos": 10
+        },
+        {
+            "id": 2,
+            "tipo": "verdadero_falso",
+            "pregunta": "R es un software de código abierto y gratuito.",
+            "respuesta": true,
+            "explicacion": "R es un lenguaje y entorno de programación estadística completamente gratuito y de código abierto, mantenido por la R Foundation.",
+            "puntos": 10
+        },
+        {
+            "id": 3,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué ventaja principal ofrece Python sobre otros softwares estadísticos tradicionales?",
+            "opciones": [
+                "Es el más antiguo",
+                "Su interfaz gráfica intuitiva",
+                "Su versatilidad y uso general más allá de estadística",
+                "Solo funciona en Windows"
+            ],
+            "respuesta": 2,
+            "explicacion": "Python es un lenguaje de propósito general que, además de estadística, sirve para desarrollo web, inteligencia artificial, automatización y más.",
+            "puntos": 10
+        },
+        {
+            "id": 4,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál software estadístico es ampliamente utilizado en ciencias sociales y tiene una interfaz principalmente de menús?",
+            "opciones": [
+                "Python",
+                "SPSS",
+                "Julia",
+                "SAS"
+            ],
+            "respuesta": 1,
+            "explicacion": "SPSS (Statistical Package for the Social Sciences) de IBM es conocido por su interfaz gráfica de menús, muy popular en ciencias sociales.",
+            "puntos": 10
+        },
+        {
+            "id": 5,
+            "tipo": "verdadero_falso",
+            "pregunta": "Stata es un software privativo (de pago) que combina interfaz de menús y comandos.",
+            "respuesta": true,
+            "explicacion": "Stata es un software comercial que ofrece tanto una interfaz gráfica como un lenguaje de comandos propio (.do files), muy usado en economía y epidemiología.",
+            "puntos": 10
+        },
+        {
+            "id": 6,
+            "tipo": "opcion_multiple",
+            "pregunta": "La interfaz de RStudio es principalmente:",
+            "opciones": [
+                "Solo menús y botones",
+                "Un entorno de desarrollo integrado (IDE) para R",
+                "Un navegador web",
+                "Un gestor de bases de datos"
+            ],
+            "respuesta": 1,
+            "explicacion": "RStudio es un IDE (Entorno de Desarrollo Integrado) diseñado específicamente para trabajar con R, que organiza el código, gráficos y datos en paneles.",
+            "puntos": 10
+        },
+        {
+            "id": 7,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué formato de archivo usa R para guardar scripts?",
+            "opciones": [
+                ".do",
+                ".py",
+                ".R",
+                ".sps"
+            ],
+            "respuesta": 2,
+            "explicacion": "Los scripts de R se guardan con extensión .R. Stata usa .do, Python usa .py y SPSS usa .sps.",
+            "puntos": 10
+        },
+        {
+            "id": 8,
+            "tipo": "verdadero_falso",
+            "pregunta": "Python requiere instalar librerías adicionales (como pandas y numpy) para realizar análisis estadístico avanzado.",
+            "respuesta": true,
+            "explicacion": "Python por sí solo tiene capacidades limitadas de estadística. Se necesitan librerías como NumPy, Pandas, SciPy, Statsmodels y Matplotlib/Seaborn.",
+            "puntos": 10
+        },
+        {
+            "id": 9,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Cuál de estos pares es correcto (software - empresa/origen)?",
+            "opciones": [
+                "SPSS - Microsoft",
+                "Stata - StataCorp",
+                "R - Google",
+                "Python - Apple"
+            ],
+            "respuesta": 1,
+            "explicacion": "Stata es desarrollado por StataCorp. SPSS pertenece a IBM, R fue creado por la R Foundation, y Python por la Python Software Foundation.",
+            "puntos": 10
+        },
+        {
+            "id": 10,
+            "tipo": "opcion_multiple",
+            "pregunta": "¿Qué significa el acrónimo SPSS?",
+            "opciones": [
+                "Statistical Program for Social Science",
+                "Statistical Package for the Social Sciences",
+                "Standard Package for Statistical Studies",
+                "Software Profesional para Sistemas Sociales"
+            ],
+            "respuesta": 1,
+            "explicacion": "SPSS significa 'Statistical Package for the Social Sciences', aunque actualmente IBM lo ha rebautizado como IBM SPSS Statistics.",
+            "puntos": 10
+        }
+    ]
+}
